@@ -16,6 +16,8 @@ docker compose up --build -d
 - Frontend: http://localhost:5173
 - Backend API: http://localhost:4000/api
 
+Guía paso a paso (incluye cómo iniciar Docker Desktop y verificar que todo quedó arriba): [LEVANTAR_APP.md](LEVANTAR_APP.md)
+
 ## Cómo detener la app
 
 ```
